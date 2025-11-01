@@ -1,0 +1,13 @@
+__pycache__/
+env/
+.venv/
+node_modules/
+frontend/.next/
+backend/__pycache__/
+backend/.venv/
+*.pyc
+*.pkl
+instance/
+.env
+chromadb/
+HF_cache/
